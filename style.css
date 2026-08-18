@@ -1,0 +1,82 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  
+}
+
+/*Зроби цей сайт красивим 😉*/
+
+}
+
+/* Шапка сайту */
+header {
+  background: linear-gradient(135deg, #0b1e36, #1e3c72);
+  color: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+/* Основний контент */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Заголовки розділів */
+h2 {
+  color: #0b1e36;
+  border-bottom: 3px solid #0072ce;
+  padding-bottom: 8px;
+  margin-top: 30px;
+}
+
+/* Таблиці */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidde 
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0b1e36;
+  color: #ffffff;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+a{
+    text-decoration: none;
+    color:white;
+    padding: 15px 30px;
+    background-color: #000000;
+    border-radius: 8px;
+    transition:  all 0.3s;
+}
+
+a:hover{
+    text-decoration: none;
+    color:white;
+    padding: 15px 30px;
+    background-color: #FF0000;
+    border-radius: 8px;
+    transition:  all 0.3s;
+}
